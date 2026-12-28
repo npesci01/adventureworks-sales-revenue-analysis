@@ -30,7 +30,7 @@ The Director has requested two pieces of work:
 |-|-|
 |`01_sales_performance` to `04_geographic_analysis`|SQL analysis scripts|
 |`05_powerbi_views.sql`|SQL views behind the dashboard|
-|`AdventureWorks-Sales-Performance-Dashboard.pbix`|Power BI report|
+|[AdventureWorks_Sales_Performance_Dashboard.pbix](AdventureWorks_Sales_Performance_Dashboard.pbix)|Power BI report|
 |`Dashboard images`|Screenshots of the report and data model|
 
 ## Contents
